@@ -67,4 +67,4 @@ python + SQL Based project
 
 LinkedIn:https://www.linkedin.com/in/mansi-shimpi87?utm_source=share_via&utm_content=profile&utm_medium=member_android
 Email: shimpimansi87@gmail.com
-Where to add this all
+
